@@ -36,10 +36,10 @@ scoreboard objectives add simplenergy.pulverizer_progress_6 dummy
 scoreboard objectives add simplenergy.pulverizer_progress_7 dummy
 
 # Chunk of the persistent utility entities
-forceload add -30000000 1600
+execute in minecraft:overworld run forceload add -30000000 1600
 
 # Persistent item_display 'pulverizer_recipe'
-execute unless entity 88c74f57-e693-5c1c-b41f-8b268af30ed5 run summon minecraft:item_display -30000000 0 1600 {UUID:uuid("88c74f57-e693-5c1c-b41f-8b268af30ed5"),Tags:["smithed.entity","smithed.strict"],view_range:0f}
+execute in minecraft:overworld unless entity 88c74f57-e693-5c1c-b41f-8b268af30ed5 run summon minecraft:item_display -30000000 0 1600 {UUID:uuid("88c74f57-e693-5c1c-b41f-8b268af30ed5"),Tags:["smithed.entity","smithed.strict"],view_range:0f}
 
 # Score for the on/off state of servo mechanisms
 scoreboard objectives add simplenergy.servo_off dummy
