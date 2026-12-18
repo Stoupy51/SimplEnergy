@@ -1,9 +1,9 @@
 {
 	"pack": {
-		"pack_format": 121,
-		"description": "SimplEnergy [2.4.2] by Stoupy51",
+		"pack_format": 129,
+		"description": "SimplEnergy [2.4.3] by Stoupy51",
 		"min_format": [
-			121,
+			129,
 			0
 		],
 		"max_format": [
