@@ -77,7 +77,6 @@ execute if score #working {ns}.data matches 1.. if score #second {ns}.data match
 	write_function(funcs.tick, content)
 	write_load_file("\n".join(f"scoreboard objectives add {ns}.pulverizer_progress_{i} dummy" for i in range(PULVERIZER_SLOTS)))
 	write_function(funcs["load_slots"], f"""
-data modify block ~ ~ ~ components."minecraft:custom_data".unjank.container_id set value "simplenergy:pulverizer"
 data modify storage {ns}:temp slots set value [{{}},{','.join(['{"blocked":true}'] * (PULVERIZER_SLOTS - 1))}]
 data modify storage {ns}:temp slots set from entity @s item.components."minecraft:custom_data".{ns}.pulverizer_slots
 """ + "\n".join(
@@ -294,7 +293,7 @@ execute if data storage {ns}:temp slots run data modify entity @s Item.component
  slots saved.","color":"dark_gray","italic":false}}
 """)
 	write_function(funcs.place_secondary, f"""
-# Copy slots to the item components
+data modify block ~ ~ ~ components."minecraft:custom_data".unjank.container_id set value "{ns}:pulverizer"
 data modify entity @s item.components."minecraft:custom_data".{ns}.pulverizer_slots\
  set from entity @p[tag={ns}.placer] SelectedItem.components."minecraft:custom_data".{ns}.pulverizer_slots
 """)

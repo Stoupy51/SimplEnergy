@@ -13,7 +13,8 @@ await block ~1 ~ ~2 minecraft:barrel
 loot replace entity @s weapon.mainhand loot simplenergy:i/pulverizer
 item modify entity @s weapon.mainhand {type:"minecraft:set_count",count:2}
 dummy @s use block ~2 ~-1 ~2
-await data block ~2 ~ ~2 components."minecraft:custom_data".unjank{container_id:"simplenergy:pulverizer"}
+await block ~2 ~ ~2 minecraft:barrel
+assert data block ~2 ~ ~2 components."minecraft:custom_data".unjank{container_id:"simplenergy:pulverizer"}
 
 item replace entity @s weapon.mainhand with minecraft:furnace
 dummy @s use block ~3 ~-1 ~2
