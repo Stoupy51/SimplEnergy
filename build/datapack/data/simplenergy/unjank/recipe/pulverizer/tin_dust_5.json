@@ -1,7 +1,7 @@
 {
 	"category": "simplenergy:pulverizer",
 	"slots": {
-		"input": {"source": {"type": "unjank:item","item": {"id": "minecraft:recovery_compass","count": 1,"components": {"minecraft:item_name": {"text": "Deepslate Tin Ore"},"minecraft:lore": [{"text": "Mechanization","italic": true,"color": "blue"}]}}}},
+		"input": {"source": {"type": "unjank:item","item": {"id": "minecraft:recovery_compass","count": 1,"components": {"minecraft:item_name": {"translate": "simplenergy.deepslate_tin_ore","fallback": "Deepslate Tin Ore"},"minecraft:lore": [{"translate": "simplenergy.mechanization","fallback": "Mechanization","italic": true,"color": "blue"}]}}}},
 		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/tin_dust"]},"count": 2}
 	}
 }

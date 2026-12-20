@@ -2,7 +2,7 @@
 	"category": "stewbeet:mining",
 	"slots": {
 		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/deepslate_simplunium_ore"]}},
-		"context": {"source": {"type": "unjank:item","item": {"id": "minecraft:diamond_pickaxe","components": {"minecraft:lore": ["Without Silk Touch","Base drops: 1-2"]}}}},
+		"context": {"source": {"type": "unjank:item","item": {"id": "minecraft:diamond_pickaxe","components": {"minecraft:lore": [{"translate": "simplenergy.without_silk_touch","fallback": "Without Silk Touch","color": "gray","italic": false},{"translate": "simplenergy.base_drops","fallback": "Base drops","color": "gray","italic": false,"extra": [{"text": ": ","color": "aqua","extra": ["1-2"]}]}]}}}},
 		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/raw_simplunium"]},"count": 1}
 	}
 }
