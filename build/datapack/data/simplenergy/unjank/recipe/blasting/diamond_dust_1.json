@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:blasting",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/diamond_dust"]}},
+		"result": {"source": {"type": "unjank:item","item": {"id": "diamond","count": 1}},"count": 1}
+	}
+}

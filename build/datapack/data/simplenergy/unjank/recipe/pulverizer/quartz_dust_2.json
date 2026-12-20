@@ -1,0 +1,7 @@
+{
+	"category": "simplenergy:pulverizer",
+	"slots": {
+		"input": {"source": {"type": "unjank:item","item": {"id": "quartz","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/quartz_dust"]},"count": 1}
+	}
+}

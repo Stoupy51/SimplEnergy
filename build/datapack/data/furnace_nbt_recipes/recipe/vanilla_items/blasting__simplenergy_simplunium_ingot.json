@@ -1,0 +1,51 @@
+{
+	"type": "minecraft:blasting",
+	"ingredient": "minecraft:recovery_compass",
+	"result": {
+		"id": "minecraft:recovery_compass",
+		"count": 1,
+		"components": {
+			"minecraft:custom_data": {
+				"smithed": {
+					"dict": {
+						"ingot": {
+							"simplunium": true
+						}
+					},
+					"id": "simplenergy:simplunium_ingot",
+					"origin": "simplenergy",
+					"ignore": {
+						"functionality": true,
+						"crafting": true
+					}
+				},
+				"simplenergy": {
+					"simplunium_ingot": true
+				}
+			},
+			"minecraft:item_model": "simplenergy:simplunium_ingot",
+			"minecraft:item_name": {
+				"translate": "simplenergy.simplunium_ingot","fallback": "Simplunium Ingot"
+			},
+			"minecraft:lore": [
+				[
+					"",
+					{
+						"text": "ꀁ",
+						"color": "white",
+						"italic": false,
+						"font": "simplenergy:tooltip"
+					},
+					[{
+						"text":"뀁",
+						"italic": false,
+						"color": "white",
+						"font": "simplenergy:tooltip"
+					}, {"translate": "simplenergy","fallback": "SimplEnergy"}]
+				]
+			]
+		}
+	},
+	"experience": 0.8,
+	"cookingtime": 200
+}

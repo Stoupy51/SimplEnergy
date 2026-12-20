@@ -1,0 +1,7 @@
+{
+	"category": "simplenergy:pulverizer",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:recipes/mechanization/tin_ingot"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/tin_dust"]},"count": 1}
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"category": "simplenergy:pulverizer",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/raw_simplunium"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/simplunium_dust"]},"count": 2}
+	}
+}

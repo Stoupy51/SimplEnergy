@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:blasting",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/raw_simplunium"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/simplunium_ingot"]},"count": 1}
+	}
+}

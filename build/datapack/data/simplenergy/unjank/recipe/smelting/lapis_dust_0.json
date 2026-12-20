@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:smelting",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/lapis_dust"]}},
+		"result": {"source": {"type": "unjank:item","item": {"id": "lapis_lazuli","count": 1}},"count": 1}
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"category": "simplenergy:pulverizer",
+	"slots": {
+		"input": {"source": {"type": "unjank:item","item": {"id": "deepslate_emerald_ore","count": 1}}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/emerald_dust"]},"count": 2}
+	}
+}

@@ -1,0 +1,7 @@
+{
+	"category": "smithed.crafter:crafter",
+	"slots": {
+		"grid_0_0": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/raw_simplunium_block"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/raw_simplunium"]},"count": 9}
+	}
+}

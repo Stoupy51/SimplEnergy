@@ -6,6 +6,7 @@
 # @within	simplenergy:custom_blocks/pulverizer/tick
 #
 
+data modify block ~ ~ ~ components."minecraft:custom_data".unjank.container_id set value "simplenergy:pulverizer"
 data modify storage simplenergy:temp slots set value [{},{"blocked":true},{"blocked":true},{"blocked":true},{"blocked":true},{"blocked":true},{"blocked":true},{"blocked":true}]
 data modify storage simplenergy:temp slots set from entity @s item.components."minecraft:custom_data".simplenergy.pulverizer_slots
 execute unless data storage simplenergy:temp slots[0].blocked run tag @s add simplenergy.pulverizer_unlocked_0

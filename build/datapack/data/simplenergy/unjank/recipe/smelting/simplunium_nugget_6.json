@@ -1,0 +1,7 @@
+{
+	"category": "furnace_nbt_recipes:smelting",
+	"slots": {
+		"input": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/simplunium_pickaxe"]}},
+		"result": {"source": {"type": "unjank:loot","loot": ["simplenergy:i/simplunium_nugget"]},"count": 1}
+	}
+}
