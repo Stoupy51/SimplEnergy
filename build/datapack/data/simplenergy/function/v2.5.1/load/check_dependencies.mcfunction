@@ -1,7 +1,7 @@
 
-#> simplenergy:v2.5.0/load/check_dependencies
+#> simplenergy:v2.5.1/load/check_dependencies
 #
-# @within	simplenergy:v2.5.0/load/secondary
+# @within	simplenergy:v2.5.1/load/secondary
 #
 
 ## Check if SimplEnergy is loadable (dependencies)
