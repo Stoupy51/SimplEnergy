@@ -11,7 +11,8 @@ function energy:v1/api/break_machine
 
 
 # Replace the item with the custom one
-execute as @n[type=item,nbt={Item:{id:"minecraft:daylight_detector"}},distance=..1] run function simplenergy:custom_blocks/solar_panel/replace_item
+function simplenergy:custom_blocks/_drop/find {host:"minecraft:daylight_detector"}
+execute as @e[type=item,tag=simplenergy.drop,distance=..16] run function simplenergy:custom_blocks/solar_panel/replace_item
 
 # Decrease count scores
 scoreboard players remove #total_custom_blocks simplenergy.data 1

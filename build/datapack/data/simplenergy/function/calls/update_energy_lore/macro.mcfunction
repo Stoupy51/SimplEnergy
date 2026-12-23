@@ -1,7 +1,7 @@
 
 #> simplenergy:calls/update_energy_lore/macro
 #
-# @executed	as @n[type=item,nbt={Item:{id:"minecraft:gold_block"}},distance=..1]
+# @executed	as @e[type=item,tag=simplenergy.drop,distance=..16]
 #
 # @within	simplenergy:calls/update_energy_lore/main with storage simplenergy:temp macro
 #

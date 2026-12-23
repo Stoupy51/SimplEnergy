@@ -7,7 +7,8 @@
 #
 
 # Replace the item with the custom one
-execute as @n[type=item,nbt={Item:{id:"minecraft:iron_block"}},distance=..1] run function simplenergy:custom_blocks/machine_block/replace_item
+function simplenergy:custom_blocks/_drop/find {host:"minecraft:iron_block"}
+execute as @e[type=item,tag=simplenergy.drop,distance=..16] run function simplenergy:custom_blocks/machine_block/replace_item
 
 # Decrease count scores
 scoreboard players remove #total_custom_blocks simplenergy.data 1

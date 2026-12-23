@@ -1,7 +1,7 @@
 
 #> simplenergy:utils/keep_energy
 #
-# @executed	as @n[type=item,nbt={Item:{id:"minecraft:gold_block"}},distance=..1]
+# @executed	as @e[type=item,tag=simplenergy.drop,distance=..16]
 #
 # @within	simplenergy:custom_blocks/simple_battery/replace_item
 #			simplenergy:custom_blocks/advanced_battery/replace_item

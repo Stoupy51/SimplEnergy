@@ -7,6 +7,6 @@
 #
 
 # Replace the item with the custom one
-data modify entity @s Item.components set from storage simplenergy:items all.servo_inserter.components
 data modify entity @s Item.id set from storage simplenergy:items all.servo_inserter.id
+data modify entity @s Item.components set from storage simplenergy:items all.servo_inserter.components
 

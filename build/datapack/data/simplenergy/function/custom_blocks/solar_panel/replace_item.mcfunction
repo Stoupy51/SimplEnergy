@@ -1,12 +1,15 @@
 
 #> simplenergy:custom_blocks/solar_panel/replace_item
 #
-# @executed	as @n[type=item,nbt={Item:{id:"minecraft:daylight_detector"}},distance=..1]
+# @executed	as @e[type=item,tag=simplenergy.drop,distance=..16]
 #
-# @within	simplenergy:custom_blocks/solar_panel/destroy [ as @n[type=item,nbt={Item:{id:"minecraft:daylight_detector"}},distance=..1] ]
+# @within	simplenergy:custom_blocks/solar_panel/destroy [ as @e[type=item,tag=simplenergy.drop,distance=..16] ]
 #
 
+# The item destroy found or summoned for this block
+tag @s remove simplenergy.drop
+
 # Replace the item with the custom one
-data modify entity @s Item.components set from storage simplenergy:items all.solar_panel.components
 data modify entity @s Item.id set from storage simplenergy:items all.solar_panel.id
+data modify entity @s Item.components set from storage simplenergy:items all.solar_panel.components
 
