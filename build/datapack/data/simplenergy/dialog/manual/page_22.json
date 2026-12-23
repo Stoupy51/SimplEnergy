@@ -62,7 +62,8 @@
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"G\n","\"",{"text": "$耹"},"\n","\"",{"text": "U$"},"\n","\"\"\"\"U$U$",{"text": "$$肽"},"\n","\"\"\"\"U$U$",{"text": "U$"},"\n","\n\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy.smelting","fallback": "Smelting"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.quartz_dust","fallback": "Quartz Dust","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$肽"},"\"\"\"\"#U$",{"text": "$$耹"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.quartz","fallback": "Quartz","color": "gray"}]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$肼"},"\"\"\"\"#U$",{"text": "$$肻"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.nether_quartz_ore","fallback": "Nether Quartz Ore","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

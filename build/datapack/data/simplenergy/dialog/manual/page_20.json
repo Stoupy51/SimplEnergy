@@ -64,7 +64,8 @@
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$聵"},"\"\"\"\"#U$",{"text": "$$耷"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.diamond","fallback": "Diamond","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$肴"},"\"\"\"\"#U$",{"text": "$$肳"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.diamond_ore","fallback": "Diamond Ore","color": "gray"}]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$肶"},"\"\"\"\"#U$",{"text": "$$肳"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.deepslate_diamond_ore","fallback": "Deepslate Diamond Ore","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

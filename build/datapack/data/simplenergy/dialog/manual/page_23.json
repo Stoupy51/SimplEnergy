@@ -62,7 +62,8 @@
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"G\n","\"",{"text": "$耺"},"\n","\"",{"text": "U$"},"\n","\"\"\"\"U$U$",{"text": "$$胁"},"\n","\"\"\"\"U$U$",{"text": "U$"},"\n","\n\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy.smelting","fallback": "Smelting"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.netherite_dust","fallback": "Netherite Dust","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$胁"},"\"\"\"\"#U$",{"text": "$$耺"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.netherite_scrap","fallback": "Netherite Scrap","color": "gray"}]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"I\n","\n\n","\"",{"text": "$胀"},"\"\"\"\"#U$",{"text": "$$肿"},"\n","\"",{"text": "U$"},"\"\"\"\"#U$",{"text": "U$"},"\n","\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy_pulverizing","fallback": "(SimplEnergy) Pulverizing"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.ancient_debris","fallback": "Ancient Debris","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

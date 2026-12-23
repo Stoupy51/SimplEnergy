@@ -68,7 +68,8 @@
 				{"text": "2\n","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"F\n","\"",{"text": "$肣"},{"text": "$肣"},"\n","\"",{"text": "U$"},{"text": "U$"},"\n","\"",{"text": "$肝"},{"text": "$肝"},"U$\"\"",{"text": "$$耪"},"\n","\"",{"text": "U$"},{"text": "U$"},"U$\"\"",{"text": "U$"},"\n","\"",{"text": "$肝"},{"text": "$肝"},"\n","\"",{"text": "U$"},{"text": "U$"},"\n"],{"text": "\n- x2 ","color": "gray"},{"translate": "simplenergy.iron_ingot","fallback": "Iron Ingot","color": "gray"},{"text": "\n- x4 ","color": "gray"},{"translate": "simplenergy.copper_ingot","fallback": "Copper Ingot","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"translate": "simplenergy.a_diagnostic_tool_for_energy_systems","fallback": "A diagnostic tool for energy systems.","color": "yellow"},[{"text":"\n","color": "gray"}, {"translate": "simplenergy.hold_in_your_offhand_to_automatically_scan_machines_when_looking","fallback": "Hold in your offhand to automatically scan machines when looking at them."}]]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"F\n","\"",{"text": "$肣"},{"text": "$肣"},"\n","\"",{"text": "U$"},{"text": "U$"},"\n","\"",{"text": "$肝"},{"text": "$肝"},"U$\"\"",{"text": "$$耪"},"\n","\"",{"text": "U$"},{"text": "U$"},"U$\"\"",{"text": "U$"},"\n","\"",{"text": "$肝"},{"text": "$肝"},"\n","\"",{"text": "U$"},{"text": "U$"},"\n"],{"text": "\n- x2 ","color": "gray"},{"translate": "simplenergy.iron_ingot","fallback": "Iron Ingot","color": "gray"},{"text": "\n- x4 ","color": "gray"},{"translate": "simplenergy.copper_ingot","fallback": "Copper Ingot","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

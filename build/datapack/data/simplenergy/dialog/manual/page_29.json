@@ -74,7 +74,8 @@
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"translate": "simplenergy.simplunium_boots","fallback": "Simplunium Boots","color": "yellow"},[{"text":"\n","color": "gray"}, {"translate": "simplenergy.armor_2_5_iron_2","fallback": "Armor: 2.5 (iron: 2)"}],[{"text":"\n","color": "gray"}, {"translate": "simplenergy.durability_585_iron_195","fallback": "Durability: 585 (iron: 195)"}]]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"F\n","\"",{"text": "$耧"},"U$",{"text": "$耧"},"\n","\"",{"text": "U$"},"U$",{"text": "U$"},"\n","\"",{"text": "$耧"},"U$",{"text": "$耧"},"\"\"",{"text": "$$聀"},"\n","\"",{"text": "U$"},"U$",{"text": "U$"},"\"\"",{"text": "U$"},"\n","\n\n"],{"text": "\n- x4 ","color": "gray"},{"translate": "simplenergy.simplunium_ingot","fallback": "Simplunium Ingot","color": "gray"}]},"click_event": {"action": "show_dialog","dialog": "simplenergy:manual/page_8"}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"G\n","\"",{"text": "$聀"},"\n","\"",{"text": "U$"},"\n","\"\"\"\"U$U$",{"text": "$$耬"},"\n","\"\"\"\"U$U$",{"text": "U$"},"\n","\n\n"],[{"text":"\n","color": "yellow"}, {"translate": "simplenergy.smelting","fallback": "Smelting"}],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.simplunium_boots","fallback": "Simplunium Boots","color": "gray"}]},"click_event": {"action": "show_dialog","dialog": "simplenergy:manual/page_9"}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

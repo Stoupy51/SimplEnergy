@@ -72,7 +72,8 @@
 				{"text": "2\n","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"F\n","\"","U$",{"text": "$聻"},"U$","\n","\"","U$",{"text": "U$"},"U$","\n","\"",{"text": "$聻"},{"text": "$聗"},{"text": "$聻"},"\"\"",{"text": "$$聘"},"\n","\"",{"text": "U$"},{"text": "U$"},{"text": "U$"},"\"\"",{"text": "U$"},"\n","\"","U$",{"text": "$聻"},"U$","\n","\"","U$",{"text": "U$"},"U$","\n"],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.advanced_cable","fallback": "Advanced Cable","color": "gray"},{"text": "\n- x4 ","color": "gray"},{"translate": "simplenergy.redstone_block","fallback": "Redstone Block","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"translate": "simplenergy.high_capacity_energy_transmission_cable","fallback": "High-capacity energy transmission cable.","color": "yellow"},[{"text":"\n","color": "gray"}, {"translate": "simplenergy.top_tier_cable_for_maximum_energy_transfer","fallback": "Top-tier cable for maximum energy transfer"}]]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"F\n","\"","U$",{"text": "$聻"},"U$","\n","\"","U$",{"text": "U$"},"U$","\n","\"",{"text": "$聻"},{"text": "$聗"},{"text": "$聻"},"\"\"",{"text": "$$聘"},"\n","\"",{"text": "U$"},{"text": "U$"},{"text": "U$"},"\"\"",{"text": "U$"},"\n","\"","U$",{"text": "$聻"},"U$","\n","\"","U$",{"text": "U$"},"U$","\n"],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.advanced_cable","fallback": "Advanced Cable","color": "gray"},{"text": "\n- x4 ","color": "gray"},{"translate": "simplenergy.redstone_block","fallback": "Redstone Block","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}

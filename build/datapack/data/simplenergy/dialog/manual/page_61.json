@@ -62,7 +62,8 @@
 				{"text": "2\n","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"E\n","\"",{"text": "$聠"},"\n","\"",{"text": "U$"},"U$U$",{"text": "$$聠"},"\n\"","U$U$U$",{"text": "U$"},"\n","\n"],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy_manual","fallback": "SimplEnergy Manual","color": "gray"}]}},
 				{"text": "0##","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"E\n","\"",{"text": "$肄"},{"text": "$耧"},"\n","\"",{"text": "U$"},{"text": "U$"},"U$",{"text": "$$聠"},"\n\"","U$U$U$",{"text": "U$"},"\n","\n"],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.book","fallback": "Book","color": "gray"},{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy.simplunium_ingot","fallback": "Simplunium Ingot","color": "gray"}]}},
 				{"text": "0","hover_event": {"action": "show_text","value": [{"text": ""},[{"text": "","font": "simplenergy:manual","color": "white"},"\"E\n","\"",{"text": "$聠"},"\n","\"",{"text": "U$"},"U$U$",{"text": "$$聠"},"\n\"","U$U$U$",{"text": "U$"},"\n","\n"],{"text": "\n- x1 ","color": "gray"},{"translate": "simplenergy_manual","fallback": "SimplEnergy Manual","color": "gray"}]}},
-				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+				"\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+				{"text": "                                 ","font": "minecraft:default"}
 			],
 			"width": 140
 		}
