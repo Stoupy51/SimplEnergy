@@ -1,7 +1,7 @@
 
-#> simplenergy:v2.5.1/second_5
+#> simplenergy:v2.5.2/second_5
 #
-# @within	simplenergy:v2.5.1/tick
+# @within	simplenergy:v2.5.2/tick
 #
 
 # Reset timer

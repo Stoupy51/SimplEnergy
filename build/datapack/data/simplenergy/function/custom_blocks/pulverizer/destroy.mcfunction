@@ -6,9 +6,6 @@
 # @within	simplenergy:custom_blocks/_groups/minecraft_barrel
 #
 
-# ItemIO compatibility
-function #itemio:calls/container/destroy
-
 # Copy slots to storage
 data modify storage simplenergy:temp slots set value [{},{},{},{},{},{},{},{}]
 execute unless entity @s[tag=simplenergy.pulverizer_unlocked_0] run data modify storage simplenergy:temp slots[0].blocked set value true
