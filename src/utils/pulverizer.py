@@ -314,5 +314,4 @@ tag @s add itemio.container.hopper
 		content += f'{base} append value {{"Slot":{i+2*9}b,"mode":"output","allowed_side":{{"bottom":true}}}}\n'
 	content += "function #itemio:calls/container/init\n"
 	write_function(funcs.place_secondary, content)
-	write_function(funcs.destroy, "# ItemIO compatibility\nfunction #itemio:calls/container/destroy\n\n", prepend = True)
 
